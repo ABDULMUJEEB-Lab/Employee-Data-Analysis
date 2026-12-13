@@ -28,8 +28,8 @@ This project explores an employee dataset to uncover insights into workforce dem
 - Employee Status
 
 ## Project Files
-- `Employee-Data-Analysis.pbix` – Power BI project file.
-- `Employee-Dashboard.png` – Dashboard screenshot.
+- `Company Employee Analysis.pbix` – Power BI project file.
+- `exe.png` and `exe2.png` – Dashboard screenshots.
 
 ## Conclusion
 This project demonstrates the application of data analytics and visualisation techniques to HR data, supporting better understanding of workforce composition and organisational trends.
